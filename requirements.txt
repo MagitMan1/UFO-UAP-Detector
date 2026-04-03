@@ -1,0 +1,17 @@
+# UAP / Aerial Anomaly Detection System
+# Core dependencies
+
+opencv-python>=4.8.0
+yt-dlp>=2024.1.1
+ultralytics>=8.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Optional GPU acceleration
+# torch>=2.0.0          # Uncomment for CUDA/MPS acceleration
+# torchvision>=0.15.0
+
+# Utilities (usually stdlib, listed for clarity)
+# sqlite3   – stdlib
+# threading – stdlib
+# collections – stdlib
